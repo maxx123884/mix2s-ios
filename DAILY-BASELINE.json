@@ -1,0 +1,11 @@
+{
+  "accepted_version": "g71d",
+  "date": "2026-12-06",
+  "kernel_sha256": "43b490149e6b1b1e745b3e54404a47796d04734a70c7926299f5e9fb8e692d6a",
+  "cache_sha256": "ac55b3eb6544621184d3634a92b11717f6df56a30e1d2495da6ca7b1b7a2cb8c",
+  "gpu_mhz": 710,
+  "diagnostic_timer": 0,
+  "evidence": "local acceptance record: desktop/touch normal; long-term stability pending",
+  "excluded_experiment": "desktop60 cg1a/cg1d/gp1a: not accepted as a performance fix",
+  "rebuild_limit": "Hybrid source build plus address-pinned binary patch recipes; complete byte-identical from-scratch rebuild is not certified."
+}
